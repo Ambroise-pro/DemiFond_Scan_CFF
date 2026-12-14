@@ -1,0 +1,11 @@
+{
+  "id": "demifond-scan",
+  "name": "DemiFond Scan CCF",
+  "version": "1.0.0",
+  "icon": "🏃",
+  "description": "Scanne les QR de course des élèves (800 m, 3×500, laser run, barèmes perso) ; la classe est créée depuis l'appel et les résultats arrivent seuls dans les fiches.",
+  "activity": "Demi-fond",
+  "permissions": ["students", "results"],
+  "url": "https://demifond-scan-cff.vercel.app/",
+  "camera": true
+}
