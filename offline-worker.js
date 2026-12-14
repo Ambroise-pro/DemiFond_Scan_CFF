@@ -1,5 +1,5 @@
 const VERSION =
-  "df-ccf-89";
+  "df-ccf-90";
 
 
 const FILES = [
@@ -47,6 +47,10 @@ const FILES = [
   "/floating-scanner-ui.js?v=1",
 
   "/workspace-ui.js?v=17",
+
+  "/carnet-bridge.js?v=1",
+
+  "/carnet-link.js?v=1",
 
   "/scanner-ios.js?v=2",
 
